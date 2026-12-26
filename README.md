@@ -6,6 +6,8 @@ Nicolas Bray and Lior Pachter, [**MAVID: Constrained Ancestral Alignment of Mult
 
 This repository was assembled in 2026 from the authors’ Berkeley archives and the November 2003 preprint. The paper predates GitHub. The [manifest](provenance/manifest.csv) records the dates and checksums of the surviving files.
 
+Corrections to the results in the publication are [here](correction/README.md).
+
 MAVID aligns sequences along a guide tree. At each internal node it infers an ancestral sequence for each of the two child alignments, aligns the ancestors and uses their alignment to merge the two sets of sequences. Matches between genes supply constraints on the order of the aligned positions.
 
 ## The CFTR comparison
