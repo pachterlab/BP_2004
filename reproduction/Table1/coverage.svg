@@ -1,0 +1,529 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1030" height="845" viewBox="0 0 1030 845" role="img">
+<title>Exon coverage in the CFTR region</title><desc>Each row compares coverage for one species as organisms are added. Positive differences favor MAVID. The last two columns give absolute coverage in the full alignment.</desc>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g font-family="Helvetica, Arial, sans-serif">
+<text x="23" y="30" fill="#006963" font-size="13" font-weight="700" text-anchor="start">BRAY AND PACHTER     /     GENOME RESEARCH     /     2004</text>
+<text x="1004" y="30" fill="#425f70" font-size="13" font-weight="700" text-anchor="end">TABLE 1     /     NEW VISUALIZATION</text>
+<text x="23" y="73" fill="#132d3d" font-size="33" font-weight="700" text-anchor="start">Exon coverage in the CFTR region</text>
+<text x="23" y="104" fill="#132d3d" font-size="17" font-weight="400" text-anchor="start">Each cell gives MAVID minus MLAGAN coverage in percentage points. Human is included in every alignment.</text>
+<text x="130" y="150" fill="#132d3d" font-size="15" font-weight="700" text-anchor="start">Number of sequences in the alignment</text>
+<text x="936" y="150" fill="#132d3d" font-size="15" font-weight="700" text-anchor="middle">All 21 sequences</text>
+<rect x="866" y="134" width="1" height="616" fill="#c8d5da"><title></title></rect>
+<text x="23" y="180" fill="#425f70" font-size="14" font-weight="700" text-anchor="start">Species</text>
+<text x="147" y="180" fill="#425f70" font-size="14" font-weight="700" text-anchor="middle">2</text>
+<text x="183" y="180" fill="#425f70" font-size="14" font-weight="700" text-anchor="middle">3</text>
+<text x="219" y="180" fill="#425f70" font-size="14" font-weight="700" text-anchor="middle">4</text>
+<text x="255" y="180" fill="#425f70" font-size="14" font-weight="700" text-anchor="middle">5</text>
+<text x="291" y="180" fill="#425f70" font-size="14" font-weight="700" text-anchor="middle">6</text>
+<text x="327" y="180" fill="#425f70" font-size="14" font-weight="700" text-anchor="middle">7</text>
+<text x="363" y="180" fill="#425f70" font-size="14" font-weight="700" text-anchor="middle">8</text>
+<text x="399" y="180" fill="#425f70" font-size="14" font-weight="700" text-anchor="middle">9</text>
+<text x="435" y="180" fill="#425f70" font-size="14" font-weight="700" text-anchor="middle">10</text>
+<text x="471" y="180" fill="#425f70" font-size="14" font-weight="700" text-anchor="middle">11</text>
+<text x="507" y="180" fill="#425f70" font-size="14" font-weight="700" text-anchor="middle">12</text>
+<text x="543" y="180" fill="#425f70" font-size="14" font-weight="700" text-anchor="middle">13</text>
+<text x="579" y="180" fill="#425f70" font-size="14" font-weight="700" text-anchor="middle">14</text>
+<text x="615" y="180" fill="#425f70" font-size="14" font-weight="700" text-anchor="middle">15</text>
+<text x="651" y="180" fill="#425f70" font-size="14" font-weight="700" text-anchor="middle">16</text>
+<text x="687" y="180" fill="#425f70" font-size="14" font-weight="700" text-anchor="middle">17</text>
+<text x="723" y="180" fill="#425f70" font-size="14" font-weight="700" text-anchor="middle">18</text>
+<text x="759" y="180" fill="#425f70" font-size="14" font-weight="700" text-anchor="middle">19</text>
+<text x="795" y="180" fill="#425f70" font-size="14" font-weight="700" text-anchor="middle">20</text>
+<text x="831" y="180" fill="#425f70" font-size="14" font-weight="700" text-anchor="middle">21</text>
+<text x="901" y="180" fill="#006963" font-size="13" font-weight="700" text-anchor="middle">MAVID</text>
+<text x="972" y="180" fill="#a33f1e" font-size="13" font-weight="700" text-anchor="middle">MLAGAN</text>
+<text x="23" y="211" fill="#132d3d" font-size="15" font-weight="400" text-anchor="start">Zebrafish</text>
+<rect x="130" y="193" width="34" height="26" fill="#eaf0f2"><title>Zebrafish, 2 sequences. MAVID 96%, MLAGAN 96%.</title></rect>
+<text x="147" y="211" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="166" y="193" width="34" height="26" fill="#006963"><title>Zebrafish, 3 sequences. MAVID 96%, MLAGAN 32%.</title></rect>
+<text x="183" y="211" fill="white" font-size="14" font-weight="700" text-anchor="middle">+64</text>
+<rect x="202" y="193" width="34" height="26" fill="#006963"><title>Zebrafish, 4 sequences. MAVID 68%, MLAGAN 12%.</title></rect>
+<text x="219" y="211" fill="white" font-size="14" font-weight="700" text-anchor="middle">+56</text>
+<rect x="238" y="193" width="34" height="26" fill="#006963"><title>Zebrafish, 5 sequences. MAVID 68%, MLAGAN 12%.</title></rect>
+<text x="255" y="211" fill="white" font-size="14" font-weight="700" text-anchor="middle">+56</text>
+<rect x="274" y="193" width="34" height="26" fill="#006963"><title>Zebrafish, 6 sequences. MAVID 64%, MLAGAN 8%.</title></rect>
+<text x="291" y="211" fill="white" font-size="14" font-weight="700" text-anchor="middle">+56</text>
+<rect x="310" y="193" width="34" height="26" fill="#006963"><title>Zebrafish, 7 sequences. MAVID 72%, MLAGAN 8%.</title></rect>
+<text x="327" y="211" fill="white" font-size="14" font-weight="700" text-anchor="middle">+64</text>
+<rect x="346" y="193" width="34" height="26" fill="#006963"><title>Zebrafish, 8 sequences. MAVID 96%, MLAGAN 12%.</title></rect>
+<text x="363" y="211" fill="white" font-size="14" font-weight="700" text-anchor="middle">+84</text>
+<rect x="382" y="193" width="34" height="26" fill="#006963"><title>Zebrafish, 9 sequences. MAVID 96%, MLAGAN 12%.</title></rect>
+<text x="399" y="211" fill="white" font-size="14" font-weight="700" text-anchor="middle">+84</text>
+<rect x="418" y="193" width="34" height="26" fill="#006963"><title>Zebrafish, 10 sequences. MAVID 96%, MLAGAN 12%.</title></rect>
+<text x="435" y="211" fill="white" font-size="14" font-weight="700" text-anchor="middle">+84</text>
+<rect x="454" y="193" width="34" height="26" fill="#006963"><title>Zebrafish, 11 sequences. MAVID 96%, MLAGAN 12%.</title></rect>
+<text x="471" y="211" fill="white" font-size="14" font-weight="700" text-anchor="middle">+84</text>
+<rect x="490" y="193" width="34" height="26" fill="#006963"><title>Zebrafish, 12 sequences. MAVID 96%, MLAGAN 12%.</title></rect>
+<text x="507" y="211" fill="white" font-size="14" font-weight="700" text-anchor="middle">+84</text>
+<rect x="526" y="193" width="34" height="26" fill="#006963"><title>Zebrafish, 13 sequences. MAVID 96%, MLAGAN 12%.</title></rect>
+<text x="543" y="211" fill="white" font-size="14" font-weight="700" text-anchor="middle">+84</text>
+<rect x="562" y="193" width="34" height="26" fill="#006963"><title>Zebrafish, 14 sequences. MAVID 96%, MLAGAN 12%.</title></rect>
+<text x="579" y="211" fill="white" font-size="14" font-weight="700" text-anchor="middle">+84</text>
+<rect x="598" y="193" width="34" height="26" fill="#006963"><title>Zebrafish, 15 sequences. MAVID 96%, MLAGAN 12%.</title></rect>
+<text x="615" y="211" fill="white" font-size="14" font-weight="700" text-anchor="middle">+84</text>
+<rect x="634" y="193" width="34" height="26" fill="#006963"><title>Zebrafish, 16 sequences. MAVID 96%, MLAGAN 12%.</title></rect>
+<text x="651" y="211" fill="white" font-size="14" font-weight="700" text-anchor="middle">+84</text>
+<rect x="670" y="193" width="34" height="26" fill="#006963"><title>Zebrafish, 17 sequences. MAVID 96%, MLAGAN 12%.</title></rect>
+<text x="687" y="211" fill="white" font-size="14" font-weight="700" text-anchor="middle">+84</text>
+<rect x="706" y="193" width="34" height="26" fill="#006963"><title>Zebrafish, 18 sequences. MAVID 96%, MLAGAN 12%.</title></rect>
+<text x="723" y="211" fill="white" font-size="14" font-weight="700" text-anchor="middle">+84</text>
+<rect x="742" y="193" width="34" height="26" fill="#006963"><title>Zebrafish, 19 sequences. MAVID 96%, MLAGAN 12%.</title></rect>
+<text x="759" y="211" fill="white" font-size="14" font-weight="700" text-anchor="middle">+84</text>
+<rect x="778" y="193" width="34" height="26" fill="#006963"><title>Zebrafish, 20 sequences. MAVID 96%, MLAGAN 12%.</title></rect>
+<text x="795" y="211" fill="white" font-size="14" font-weight="700" text-anchor="middle">+84</text>
+<rect x="814" y="193" width="34" height="26" fill="#006963"><title>Zebrafish, 21 sequences. MAVID 96%, MLAGAN 12%.</title></rect>
+<text x="831" y="211" fill="white" font-size="14" font-weight="700" text-anchor="middle">+84</text>
+<text x="901" y="211" fill="#132d3d" font-size="15" font-weight="400" text-anchor="middle">96%</text>
+<text x="972" y="211" fill="#132d3d" font-size="15" font-weight="400" text-anchor="middle">12%</text>
+<text x="23" y="239" fill="#132d3d" font-size="15" font-weight="400" text-anchor="start">Dunnart</text>
+<rect x="166" y="221" width="34" height="26" fill="#eaf0f2"><title>Dunnart, 3 sequences. MAVID 88%, MLAGAN 88%.</title></rect>
+<text x="183" y="239" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="202" y="221" width="34" height="26" fill="#eaf0f2"><title>Dunnart, 4 sequences. MAVID 88%, MLAGAN 88%.</title></rect>
+<text x="219" y="239" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="238" y="221" width="34" height="26" fill="#f8d3bf"><title>Dunnart, 5 sequences. MAVID 41%, MLAGAN 59%.</title></rect>
+<text x="255" y="239" fill="#873118" font-size="14" font-weight="700" text-anchor="middle">−18</text>
+<rect x="274" y="221" width="34" height="26" fill="#006963"><title>Dunnart, 6 sequences. MAVID 41%, MLAGAN 0%.</title></rect>
+<text x="291" y="239" fill="white" font-size="14" font-weight="700" text-anchor="middle">+41</text>
+<rect x="310" y="221" width="34" height="26" fill="#006963"><title>Dunnart, 7 sequences. MAVID 41%, MLAGAN 0%.</title></rect>
+<text x="327" y="239" fill="white" font-size="14" font-weight="700" text-anchor="middle">+41</text>
+<rect x="346" y="221" width="34" height="26" fill="#006963"><title>Dunnart, 8 sequences. MAVID 71%, MLAGAN 0%.</title></rect>
+<text x="363" y="239" fill="white" font-size="14" font-weight="700" text-anchor="middle">+71</text>
+<rect x="382" y="221" width="34" height="26" fill="#006963"><title>Dunnart, 9 sequences. MAVID 71%, MLAGAN 0%.</title></rect>
+<text x="399" y="239" fill="white" font-size="14" font-weight="700" text-anchor="middle">+71</text>
+<rect x="418" y="221" width="34" height="26" fill="#006963"><title>Dunnart, 10 sequences. MAVID 71%, MLAGAN 0%.</title></rect>
+<text x="435" y="239" fill="white" font-size="14" font-weight="700" text-anchor="middle">+71</text>
+<rect x="454" y="221" width="34" height="26" fill="#006963"><title>Dunnart, 11 sequences. MAVID 71%, MLAGAN 0%.</title></rect>
+<text x="471" y="239" fill="white" font-size="14" font-weight="700" text-anchor="middle">+71</text>
+<rect x="490" y="221" width="34" height="26" fill="#eaf0f2"><title>Dunnart, 12 sequences. MAVID 88%, MLAGAN 88%.</title></rect>
+<text x="507" y="239" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="526" y="221" width="34" height="26" fill="#eaf0f2"><title>Dunnart, 13 sequences. MAVID 88%, MLAGAN 88%.</title></rect>
+<text x="543" y="239" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="562" y="221" width="34" height="26" fill="#eaf0f2"><title>Dunnart, 14 sequences. MAVID 88%, MLAGAN 88%.</title></rect>
+<text x="579" y="239" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="598" y="221" width="34" height="26" fill="#eaf0f2"><title>Dunnart, 15 sequences. MAVID 88%, MLAGAN 88%.</title></rect>
+<text x="615" y="239" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="634" y="221" width="34" height="26" fill="#eaf0f2"><title>Dunnart, 16 sequences. MAVID 88%, MLAGAN 88%.</title></rect>
+<text x="651" y="239" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="670" y="221" width="34" height="26" fill="#eaf0f2"><title>Dunnart, 17 sequences. MAVID 88%, MLAGAN 88%.</title></rect>
+<text x="687" y="239" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="706" y="221" width="34" height="26" fill="#eaf0f2"><title>Dunnart, 18 sequences. MAVID 88%, MLAGAN 88%.</title></rect>
+<text x="723" y="239" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="742" y="221" width="34" height="26" fill="#eaf0f2"><title>Dunnart, 19 sequences. MAVID 88%, MLAGAN 88%.</title></rect>
+<text x="759" y="239" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="778" y="221" width="34" height="26" fill="#eaf0f2"><title>Dunnart, 20 sequences. MAVID 88%, MLAGAN 88%.</title></rect>
+<text x="795" y="239" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="814" y="221" width="34" height="26" fill="#eaf0f2"><title>Dunnart, 21 sequences. MAVID 88%, MLAGAN 88%.</title></rect>
+<text x="831" y="239" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<text x="901" y="239" fill="#132d3d" font-size="15" font-weight="400" text-anchor="middle">88%</text>
+<text x="972" y="239" fill="#132d3d" font-size="15" font-weight="400" text-anchor="middle">88%</text>
+<text x="23" y="267" fill="#132d3d" font-size="15" font-weight="400" text-anchor="start">Platypus</text>
+<rect x="202" y="249" width="34" height="26" fill="#b7e3db"><title>Platypus, 4 sequences. MAVID 51%, MLAGAN 40%.</title></rect>
+<text x="219" y="267" fill="#004d48" font-size="14" font-weight="700" text-anchor="middle">+11</text>
+<rect x="238" y="249" width="34" height="26" fill="#b7e3db"><title>Platypus, 5 sequences. MAVID 51%, MLAGAN 40%.</title></rect>
+<text x="255" y="267" fill="#004d48" font-size="14" font-weight="700" text-anchor="middle">+11</text>
+<rect x="274" y="249" width="34" height="26" fill="#006963"><title>Platypus, 6 sequences. MAVID 52%, MLAGAN 25%.</title></rect>
+<text x="291" y="267" fill="white" font-size="14" font-weight="700" text-anchor="middle">+27</text>
+<rect x="310" y="249" width="34" height="26" fill="#b7e3db"><title>Platypus, 7 sequences. MAVID 51%, MLAGAN 34%.</title></rect>
+<text x="327" y="267" fill="#004d48" font-size="14" font-weight="700" text-anchor="middle">+17</text>
+<rect x="346" y="249" width="34" height="26" fill="#b7e3db"><title>Platypus, 8 sequences. MAVID 49%, MLAGAN 34%.</title></rect>
+<text x="363" y="267" fill="#004d48" font-size="14" font-weight="700" text-anchor="middle">+15</text>
+<rect x="382" y="249" width="34" height="26" fill="#b7e3db"><title>Platypus, 9 sequences. MAVID 51%, MLAGAN 34%.</title></rect>
+<text x="399" y="267" fill="#004d48" font-size="14" font-weight="700" text-anchor="middle">+17</text>
+<rect x="418" y="249" width="34" height="26" fill="#b7e3db"><title>Platypus, 10 sequences. MAVID 49%, MLAGAN 36%.</title></rect>
+<text x="435" y="267" fill="#004d48" font-size="14" font-weight="700" text-anchor="middle">+13</text>
+<rect x="454" y="249" width="34" height="26" fill="#b7e3db"><title>Platypus, 11 sequences. MAVID 51%, MLAGAN 37%.</title></rect>
+<text x="471" y="267" fill="#004d48" font-size="14" font-weight="700" text-anchor="middle">+14</text>
+<rect x="490" y="249" width="34" height="26" fill="#eaf0f2"><title>Platypus, 12 sequences. MAVID 51%, MLAGAN 51%.</title></rect>
+<text x="507" y="267" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="526" y="249" width="34" height="26" fill="#eaf0f2"><title>Platypus, 13 sequences. MAVID 51%, MLAGAN 51%.</title></rect>
+<text x="543" y="267" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="562" y="249" width="34" height="26" fill="#b7e3db"><title>Platypus, 14 sequences. MAVID 52%, MLAGAN 51%.</title></rect>
+<text x="579" y="267" fill="#004d48" font-size="14" font-weight="700" text-anchor="middle">+1</text>
+<rect x="598" y="249" width="34" height="26" fill="#b7e3db"><title>Platypus, 15 sequences. MAVID 52%, MLAGAN 51%.</title></rect>
+<text x="615" y="267" fill="#004d48" font-size="14" font-weight="700" text-anchor="middle">+1</text>
+<rect x="634" y="249" width="34" height="26" fill="#b7e3db"><title>Platypus, 16 sequences. MAVID 52%, MLAGAN 51%.</title></rect>
+<text x="651" y="267" fill="#004d48" font-size="14" font-weight="700" text-anchor="middle">+1</text>
+<rect x="670" y="249" width="34" height="26" fill="#b7e3db"><title>Platypus, 17 sequences. MAVID 52%, MLAGAN 51%.</title></rect>
+<text x="687" y="267" fill="#004d48" font-size="14" font-weight="700" text-anchor="middle">+1</text>
+<rect x="706" y="249" width="34" height="26" fill="#b7e3db"><title>Platypus, 18 sequences. MAVID 52%, MLAGAN 51%.</title></rect>
+<text x="723" y="267" fill="#004d48" font-size="14" font-weight="700" text-anchor="middle">+1</text>
+<rect x="742" y="249" width="34" height="26" fill="#b7e3db"><title>Platypus, 19 sequences. MAVID 52%, MLAGAN 51%.</title></rect>
+<text x="759" y="267" fill="#004d48" font-size="14" font-weight="700" text-anchor="middle">+1</text>
+<rect x="778" y="249" width="34" height="26" fill="#eaf0f2"><title>Platypus, 20 sequences. MAVID 51%, MLAGAN 51%.</title></rect>
+<text x="795" y="267" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="814" y="249" width="34" height="26" fill="#b7e3db"><title>Platypus, 21 sequences. MAVID 51%, MLAGAN 36%.</title></rect>
+<text x="831" y="267" fill="#004d48" font-size="14" font-weight="700" text-anchor="middle">+15</text>
+<text x="901" y="267" fill="#132d3d" font-size="15" font-weight="400" text-anchor="middle">51%</text>
+<text x="972" y="267" fill="#132d3d" font-size="15" font-weight="400" text-anchor="middle">36%</text>
+<text x="23" y="295" fill="#132d3d" font-size="15" font-weight="400" text-anchor="start">Hedgehog</text>
+<rect x="238" y="277" width="34" height="26" fill="#a33f1e"><title>Hedgehog, 5 sequences. MAVID 46%, MLAGAN 74%.</title></rect>
+<text x="255" y="295" fill="white" font-size="14" font-weight="700" text-anchor="middle">−28</text>
+<rect x="274" y="277" width="34" height="26" fill="#a33f1e"><title>Hedgehog, 6 sequences. MAVID 46%, MLAGAN 74%.</title></rect>
+<text x="291" y="295" fill="white" font-size="14" font-weight="700" text-anchor="middle">−28</text>
+<rect x="310" y="277" width="34" height="26" fill="#a33f1e"><title>Hedgehog, 7 sequences. MAVID 46%, MLAGAN 74%.</title></rect>
+<text x="327" y="295" fill="white" font-size="14" font-weight="700" text-anchor="middle">−28</text>
+<rect x="346" y="277" width="34" height="26" fill="#f8d3bf"><title>Hedgehog, 8 sequences. MAVID 56%, MLAGAN 74%.</title></rect>
+<text x="363" y="295" fill="#873118" font-size="14" font-weight="700" text-anchor="middle">−18</text>
+<rect x="382" y="277" width="34" height="26" fill="#f8d3bf"><title>Hedgehog, 9 sequences. MAVID 57%, MLAGAN 74%.</title></rect>
+<text x="399" y="295" fill="#873118" font-size="14" font-weight="700" text-anchor="middle">−17</text>
+<rect x="418" y="277" width="34" height="26" fill="#f8d3bf"><title>Hedgehog, 10 sequences. MAVID 57%, MLAGAN 73%.</title></rect>
+<text x="435" y="295" fill="#873118" font-size="14" font-weight="700" text-anchor="middle">−16</text>
+<rect x="454" y="277" width="34" height="26" fill="#f8d3bf"><title>Hedgehog, 11 sequences. MAVID 57%, MLAGAN 76%.</title></rect>
+<text x="471" y="295" fill="#873118" font-size="14" font-weight="700" text-anchor="middle">−19</text>
+<rect x="490" y="277" width="34" height="26" fill="#b7e3db"><title>Hedgehog, 12 sequences. MAVID 67%, MLAGAN 66%.</title></rect>
+<text x="507" y="295" fill="#004d48" font-size="14" font-weight="700" text-anchor="middle">+1</text>
+<rect x="526" y="277" width="34" height="26" fill="#b7e3db"><title>Hedgehog, 13 sequences. MAVID 67%, MLAGAN 64%.</title></rect>
+<text x="543" y="295" fill="#004d48" font-size="14" font-weight="700" text-anchor="middle">+3</text>
+<rect x="562" y="277" width="34" height="26" fill="#b7e3db"><title>Hedgehog, 14 sequences. MAVID 64%, MLAGAN 63%.</title></rect>
+<text x="579" y="295" fill="#004d48" font-size="14" font-weight="700" text-anchor="middle">+1</text>
+<rect x="598" y="277" width="34" height="26" fill="#b7e3db"><title>Hedgehog, 15 sequences. MAVID 66%, MLAGAN 63%.</title></rect>
+<text x="615" y="295" fill="#004d48" font-size="14" font-weight="700" text-anchor="middle">+3</text>
+<rect x="634" y="277" width="34" height="26" fill="#b7e3db"><title>Hedgehog, 16 sequences. MAVID 66%, MLAGAN 63%.</title></rect>
+<text x="651" y="295" fill="#004d48" font-size="14" font-weight="700" text-anchor="middle">+3</text>
+<rect x="670" y="277" width="34" height="26" fill="#b7e3db"><title>Hedgehog, 17 sequences. MAVID 66%, MLAGAN 63%.</title></rect>
+<text x="687" y="295" fill="#004d48" font-size="14" font-weight="700" text-anchor="middle">+3</text>
+<rect x="706" y="277" width="34" height="26" fill="#b7e3db"><title>Hedgehog, 18 sequences. MAVID 66%, MLAGAN 63%.</title></rect>
+<text x="723" y="295" fill="#004d48" font-size="14" font-weight="700" text-anchor="middle">+3</text>
+<rect x="742" y="277" width="34" height="26" fill="#b7e3db"><title>Hedgehog, 19 sequences. MAVID 67%, MLAGAN 63%.</title></rect>
+<text x="759" y="295" fill="#004d48" font-size="14" font-weight="700" text-anchor="middle">+4</text>
+<rect x="778" y="277" width="34" height="26" fill="#f8d3bf"><title>Hedgehog, 20 sequences. MAVID 60%, MLAGAN 63%.</title></rect>
+<text x="795" y="295" fill="#873118" font-size="14" font-weight="700" text-anchor="middle">−3</text>
+<rect x="814" y="277" width="34" height="26" fill="#f8d3bf"><title>Hedgehog, 21 sequences. MAVID 60%, MLAGAN 69%.</title></rect>
+<text x="831" y="295" fill="#873118" font-size="14" font-weight="700" text-anchor="middle">−9</text>
+<text x="901" y="295" fill="#132d3d" font-size="15" font-weight="400" text-anchor="middle">60%</text>
+<text x="972" y="295" fill="#132d3d" font-size="15" font-weight="400" text-anchor="middle">69%</text>
+<text x="23" y="323" fill="#132d3d" font-size="15" font-weight="400" text-anchor="start">Chicken</text>
+<rect x="274" y="305" width="34" height="26" fill="#006963"><title>Chicken, 6 sequences. MAVID 79%, MLAGAN 38%.</title></rect>
+<text x="291" y="323" fill="white" font-size="14" font-weight="700" text-anchor="middle">+41</text>
+<rect x="310" y="305" width="34" height="26" fill="#b7e3db"><title>Chicken, 7 sequences. MAVID 86%, MLAGAN 69%.</title></rect>
+<text x="327" y="323" fill="#004d48" font-size="14" font-weight="700" text-anchor="middle">+17</text>
+<rect x="346" y="305" width="34" height="26" fill="#006963"><title>Chicken, 8 sequences. MAVID 90%, MLAGAN 67%.</title></rect>
+<text x="363" y="323" fill="white" font-size="14" font-weight="700" text-anchor="middle">+23</text>
+<rect x="382" y="305" width="34" height="26" fill="#b7e3db"><title>Chicken, 9 sequences. MAVID 79%, MLAGAN 67%.</title></rect>
+<text x="399" y="323" fill="#004d48" font-size="14" font-weight="700" text-anchor="middle">+12</text>
+<rect x="418" y="305" width="34" height="26" fill="#b7e3db"><title>Chicken, 10 sequences. MAVID 83%, MLAGAN 69%.</title></rect>
+<text x="435" y="323" fill="#004d48" font-size="14" font-weight="700" text-anchor="middle">+14</text>
+<rect x="454" y="305" width="34" height="26" fill="#b7e3db"><title>Chicken, 11 sequences. MAVID 83%, MLAGAN 74%.</title></rect>
+<text x="471" y="323" fill="#004d48" font-size="14" font-weight="700" text-anchor="middle">+9</text>
+<rect x="490" y="305" width="34" height="26" fill="#b7e3db"><title>Chicken, 12 sequences. MAVID 81%, MLAGAN 74%.</title></rect>
+<text x="507" y="323" fill="#004d48" font-size="14" font-weight="700" text-anchor="middle">+7</text>
+<rect x="526" y="305" width="34" height="26" fill="#f8d3bf"><title>Chicken, 13 sequences. MAVID 71%, MLAGAN 74%.</title></rect>
+<text x="543" y="323" fill="#873118" font-size="14" font-weight="700" text-anchor="middle">−3</text>
+<rect x="562" y="305" width="34" height="26" fill="#f8d3bf"><title>Chicken, 14 sequences. MAVID 71%, MLAGAN 74%.</title></rect>
+<text x="579" y="323" fill="#873118" font-size="14" font-weight="700" text-anchor="middle">−3</text>
+<rect x="598" y="305" width="34" height="26" fill="#b7e3db"><title>Chicken, 15 sequences. MAVID 76%, MLAGAN 74%.</title></rect>
+<text x="615" y="323" fill="#004d48" font-size="14" font-weight="700" text-anchor="middle">+2</text>
+<rect x="634" y="305" width="34" height="26" fill="#b7e3db"><title>Chicken, 16 sequences. MAVID 76%, MLAGAN 74%.</title></rect>
+<text x="651" y="323" fill="#004d48" font-size="14" font-weight="700" text-anchor="middle">+2</text>
+<rect x="670" y="305" width="34" height="26" fill="#f8d3bf"><title>Chicken, 17 sequences. MAVID 71%, MLAGAN 74%.</title></rect>
+<text x="687" y="323" fill="#873118" font-size="14" font-weight="700" text-anchor="middle">−3</text>
+<rect x="706" y="305" width="34" height="26" fill="#f8d3bf"><title>Chicken, 18 sequences. MAVID 71%, MLAGAN 74%.</title></rect>
+<text x="723" y="323" fill="#873118" font-size="14" font-weight="700" text-anchor="middle">−3</text>
+<rect x="742" y="305" width="34" height="26" fill="#f8d3bf"><title>Chicken, 19 sequences. MAVID 71%, MLAGAN 74%.</title></rect>
+<text x="759" y="323" fill="#873118" font-size="14" font-weight="700" text-anchor="middle">−3</text>
+<rect x="778" y="305" width="34" height="26" fill="#f8d3bf"><title>Chicken, 20 sequences. MAVID 69%, MLAGAN 74%.</title></rect>
+<text x="795" y="323" fill="#873118" font-size="14" font-weight="700" text-anchor="middle">−5</text>
+<rect x="814" y="305" width="34" height="26" fill="#b7e3db"><title>Chicken, 21 sequences. MAVID 69%, MLAGAN 67%.</title></rect>
+<text x="831" y="323" fill="#004d48" font-size="14" font-weight="700" text-anchor="middle">+2</text>
+<text x="901" y="323" fill="#132d3d" font-size="15" font-weight="400" text-anchor="middle">69%</text>
+<text x="972" y="323" fill="#132d3d" font-size="15" font-weight="400" text-anchor="middle">67%</text>
+<text x="23" y="351" fill="#132d3d" font-size="15" font-weight="400" text-anchor="start">Rat</text>
+<rect x="310" y="333" width="34" height="26" fill="#eaf0f2"><title>Rat, 7 sequences. MAVID 100%, MLAGAN 100%.</title></rect>
+<text x="327" y="351" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="346" y="333" width="34" height="26" fill="#eaf0f2"><title>Rat, 8 sequences. MAVID 100%, MLAGAN 100%.</title></rect>
+<text x="363" y="351" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="382" y="333" width="34" height="26" fill="#eaf0f2"><title>Rat, 9 sequences. MAVID 100%, MLAGAN 100%.</title></rect>
+<text x="399" y="351" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="418" y="333" width="34" height="26" fill="#eaf0f2"><title>Rat, 10 sequences. MAVID 100%, MLAGAN 100%.</title></rect>
+<text x="435" y="351" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="454" y="333" width="34" height="26" fill="#eaf0f2"><title>Rat, 11 sequences. MAVID 100%, MLAGAN 100%.</title></rect>
+<text x="471" y="351" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="490" y="333" width="34" height="26" fill="#eaf0f2"><title>Rat, 12 sequences. MAVID 100%, MLAGAN 100%.</title></rect>
+<text x="507" y="351" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="526" y="333" width="34" height="26" fill="#eaf0f2"><title>Rat, 13 sequences. MAVID 100%, MLAGAN 100%.</title></rect>
+<text x="543" y="351" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="562" y="333" width="34" height="26" fill="#eaf0f2"><title>Rat, 14 sequences. MAVID 100%, MLAGAN 100%.</title></rect>
+<text x="579" y="351" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="598" y="333" width="34" height="26" fill="#eaf0f2"><title>Rat, 15 sequences. MAVID 100%, MLAGAN 100%.</title></rect>
+<text x="615" y="351" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="634" y="333" width="34" height="26" fill="#eaf0f2"><title>Rat, 16 sequences. MAVID 100%, MLAGAN 100%.</title></rect>
+<text x="651" y="351" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="670" y="333" width="34" height="26" fill="#eaf0f2"><title>Rat, 17 sequences. MAVID 100%, MLAGAN 100%.</title></rect>
+<text x="687" y="351" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="706" y="333" width="34" height="26" fill="#eaf0f2"><title>Rat, 18 sequences. MAVID 100%, MLAGAN 100%.</title></rect>
+<text x="723" y="351" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="742" y="333" width="34" height="26" fill="#eaf0f2"><title>Rat, 19 sequences. MAVID 100%, MLAGAN 100%.</title></rect>
+<text x="759" y="351" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="778" y="333" width="34" height="26" fill="#eaf0f2"><title>Rat, 20 sequences. MAVID 100%, MLAGAN 100%.</title></rect>
+<text x="795" y="351" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="814" y="333" width="34" height="26" fill="#eaf0f2"><title>Rat, 21 sequences. MAVID 100%, MLAGAN 100%.</title></rect>
+<text x="831" y="351" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<text x="901" y="351" fill="#132d3d" font-size="15" font-weight="400" text-anchor="middle">100%</text>
+<text x="972" y="351" fill="#132d3d" font-size="15" font-weight="400" text-anchor="middle">100%</text>
+<text x="23" y="379" fill="#132d3d" font-size="15" font-weight="400" text-anchor="start">Fugu</text>
+<rect x="346" y="361" width="34" height="26" fill="#006963"><title>Fugu, 8 sequences. MAVID 84%, MLAGAN 22%.</title></rect>
+<text x="363" y="379" fill="white" font-size="14" font-weight="700" text-anchor="middle">+62</text>
+<rect x="382" y="361" width="34" height="26" fill="#006963"><title>Fugu, 9 sequences. MAVID 84%, MLAGAN 22%.</title></rect>
+<text x="399" y="379" fill="white" font-size="14" font-weight="700" text-anchor="middle">+62</text>
+<rect x="418" y="361" width="34" height="26" fill="#006963"><title>Fugu, 10 sequences. MAVID 85%, MLAGAN 22%.</title></rect>
+<text x="435" y="379" fill="white" font-size="14" font-weight="700" text-anchor="middle">+63</text>
+<rect x="454" y="361" width="34" height="26" fill="#006963"><title>Fugu, 11 sequences. MAVID 85%, MLAGAN 22%.</title></rect>
+<text x="471" y="379" fill="white" font-size="14" font-weight="700" text-anchor="middle">+63</text>
+<rect x="490" y="361" width="34" height="26" fill="#006963"><title>Fugu, 12 sequences. MAVID 85%, MLAGAN 42%.</title></rect>
+<text x="507" y="379" fill="white" font-size="14" font-weight="700" text-anchor="middle">+43</text>
+<rect x="526" y="361" width="34" height="26" fill="#006963"><title>Fugu, 13 sequences. MAVID 88%, MLAGAN 48%.</title></rect>
+<text x="543" y="379" fill="white" font-size="14" font-weight="700" text-anchor="middle">+40</text>
+<rect x="562" y="361" width="34" height="26" fill="#006963"><title>Fugu, 14 sequences. MAVID 88%, MLAGAN 48%.</title></rect>
+<text x="579" y="379" fill="white" font-size="14" font-weight="700" text-anchor="middle">+40</text>
+<rect x="598" y="361" width="34" height="26" fill="#006963"><title>Fugu, 15 sequences. MAVID 88%, MLAGAN 48%.</title></rect>
+<text x="615" y="379" fill="white" font-size="14" font-weight="700" text-anchor="middle">+40</text>
+<rect x="634" y="361" width="34" height="26" fill="#006963"><title>Fugu, 16 sequences. MAVID 88%, MLAGAN 48%.</title></rect>
+<text x="651" y="379" fill="white" font-size="14" font-weight="700" text-anchor="middle">+40</text>
+<rect x="670" y="361" width="34" height="26" fill="#006963"><title>Fugu, 17 sequences. MAVID 88%, MLAGAN 48%.</title></rect>
+<text x="687" y="379" fill="white" font-size="14" font-weight="700" text-anchor="middle">+40</text>
+<rect x="706" y="361" width="34" height="26" fill="#006963"><title>Fugu, 18 sequences. MAVID 88%, MLAGAN 48%.</title></rect>
+<text x="723" y="379" fill="white" font-size="14" font-weight="700" text-anchor="middle">+40</text>
+<rect x="742" y="361" width="34" height="26" fill="#006963"><title>Fugu, 19 sequences. MAVID 88%, MLAGAN 48%.</title></rect>
+<text x="759" y="379" fill="white" font-size="14" font-weight="700" text-anchor="middle">+40</text>
+<rect x="778" y="361" width="34" height="26" fill="#006963"><title>Fugu, 20 sequences. MAVID 85%, MLAGAN 48%.</title></rect>
+<text x="795" y="379" fill="white" font-size="14" font-weight="700" text-anchor="middle">+37</text>
+<rect x="814" y="361" width="34" height="26" fill="#006963"><title>Fugu, 21 sequences. MAVID 85%, MLAGAN 41%.</title></rect>
+<text x="831" y="379" fill="white" font-size="14" font-weight="700" text-anchor="middle">+44</text>
+<text x="901" y="379" fill="#132d3d" font-size="15" font-weight="400" text-anchor="middle">85%</text>
+<text x="972" y="379" fill="#132d3d" font-size="15" font-weight="400" text-anchor="middle">41%</text>
+<text x="23" y="407" fill="#132d3d" font-size="15" font-weight="400" text-anchor="start">Cow</text>
+<rect x="382" y="389" width="34" height="26" fill="#eaf0f2"><title>Cow, 9 sequences. MAVID 100%, MLAGAN 100%.</title></rect>
+<text x="399" y="407" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="418" y="389" width="34" height="26" fill="#eaf0f2"><title>Cow, 10 sequences. MAVID 100%, MLAGAN 100%.</title></rect>
+<text x="435" y="407" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="454" y="389" width="34" height="26" fill="#eaf0f2"><title>Cow, 11 sequences. MAVID 100%, MLAGAN 100%.</title></rect>
+<text x="471" y="407" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="490" y="389" width="34" height="26" fill="#eaf0f2"><title>Cow, 12 sequences. MAVID 100%, MLAGAN 100%.</title></rect>
+<text x="507" y="407" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="526" y="389" width="34" height="26" fill="#eaf0f2"><title>Cow, 13 sequences. MAVID 100%, MLAGAN 100%.</title></rect>
+<text x="543" y="407" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="562" y="389" width="34" height="26" fill="#eaf0f2"><title>Cow, 14 sequences. MAVID 100%, MLAGAN 100%.</title></rect>
+<text x="579" y="407" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="598" y="389" width="34" height="26" fill="#eaf0f2"><title>Cow, 15 sequences. MAVID 100%, MLAGAN 100%.</title></rect>
+<text x="615" y="407" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="634" y="389" width="34" height="26" fill="#eaf0f2"><title>Cow, 16 sequences. MAVID 100%, MLAGAN 100%.</title></rect>
+<text x="651" y="407" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="670" y="389" width="34" height="26" fill="#eaf0f2"><title>Cow, 17 sequences. MAVID 100%, MLAGAN 100%.</title></rect>
+<text x="687" y="407" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="706" y="389" width="34" height="26" fill="#eaf0f2"><title>Cow, 18 sequences. MAVID 100%, MLAGAN 100%.</title></rect>
+<text x="723" y="407" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="742" y="389" width="34" height="26" fill="#eaf0f2"><title>Cow, 19 sequences. MAVID 100%, MLAGAN 100%.</title></rect>
+<text x="759" y="407" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="778" y="389" width="34" height="26" fill="#eaf0f2"><title>Cow, 20 sequences. MAVID 100%, MLAGAN 100%.</title></rect>
+<text x="795" y="407" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="814" y="389" width="34" height="26" fill="#eaf0f2"><title>Cow, 21 sequences. MAVID 100%, MLAGAN 100%.</title></rect>
+<text x="831" y="407" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<text x="901" y="407" fill="#132d3d" font-size="15" font-weight="400" text-anchor="middle">100%</text>
+<text x="972" y="407" fill="#132d3d" font-size="15" font-weight="400" text-anchor="middle">100%</text>
+<text x="23" y="435" fill="#132d3d" font-size="15" font-weight="400" text-anchor="start">Rabbit</text>
+<rect x="418" y="417" width="34" height="26" fill="#b7e3db"><title>Rabbit, 10 sequences. MAVID 96%, MLAGAN 90%.</title></rect>
+<text x="435" y="435" fill="#004d48" font-size="14" font-weight="700" text-anchor="middle">+6</text>
+<rect x="454" y="417" width="34" height="26" fill="#b7e3db"><title>Rabbit, 11 sequences. MAVID 95%, MLAGAN 90%.</title></rect>
+<text x="471" y="435" fill="#004d48" font-size="14" font-weight="700" text-anchor="middle">+5</text>
+<rect x="490" y="417" width="34" height="26" fill="#b7e3db"><title>Rabbit, 12 sequences. MAVID 95%, MLAGAN 90%.</title></rect>
+<text x="507" y="435" fill="#004d48" font-size="14" font-weight="700" text-anchor="middle">+5</text>
+<rect x="526" y="417" width="34" height="26" fill="#b7e3db"><title>Rabbit, 13 sequences. MAVID 95%, MLAGAN 90%.</title></rect>
+<text x="543" y="435" fill="#004d48" font-size="14" font-weight="700" text-anchor="middle">+5</text>
+<rect x="562" y="417" width="34" height="26" fill="#b7e3db"><title>Rabbit, 14 sequences. MAVID 95%, MLAGAN 90%.</title></rect>
+<text x="579" y="435" fill="#004d48" font-size="14" font-weight="700" text-anchor="middle">+5</text>
+<rect x="598" y="417" width="34" height="26" fill="#b7e3db"><title>Rabbit, 15 sequences. MAVID 95%, MLAGAN 90%.</title></rect>
+<text x="615" y="435" fill="#004d48" font-size="14" font-weight="700" text-anchor="middle">+5</text>
+<rect x="634" y="417" width="34" height="26" fill="#b7e3db"><title>Rabbit, 16 sequences. MAVID 95%, MLAGAN 90%.</title></rect>
+<text x="651" y="435" fill="#004d48" font-size="14" font-weight="700" text-anchor="middle">+5</text>
+<rect x="670" y="417" width="34" height="26" fill="#b7e3db"><title>Rabbit, 17 sequences. MAVID 94%, MLAGAN 90%.</title></rect>
+<text x="687" y="435" fill="#004d48" font-size="14" font-weight="700" text-anchor="middle">+4</text>
+<rect x="706" y="417" width="34" height="26" fill="#b7e3db"><title>Rabbit, 18 sequences. MAVID 94%, MLAGAN 90%.</title></rect>
+<text x="723" y="435" fill="#004d48" font-size="14" font-weight="700" text-anchor="middle">+4</text>
+<rect x="742" y="417" width="34" height="26" fill="#b7e3db"><title>Rabbit, 19 sequences. MAVID 94%, MLAGAN 90%.</title></rect>
+<text x="759" y="435" fill="#004d48" font-size="14" font-weight="700" text-anchor="middle">+4</text>
+<rect x="778" y="417" width="34" height="26" fill="#b7e3db"><title>Rabbit, 20 sequences. MAVID 94%, MLAGAN 90%.</title></rect>
+<text x="795" y="435" fill="#004d48" font-size="14" font-weight="700" text-anchor="middle">+4</text>
+<rect x="814" y="417" width="34" height="26" fill="#b7e3db"><title>Rabbit, 21 sequences. MAVID 94%, MLAGAN 90%.</title></rect>
+<text x="831" y="435" fill="#004d48" font-size="14" font-weight="700" text-anchor="middle">+4</text>
+<text x="901" y="435" fill="#132d3d" font-size="15" font-weight="400" text-anchor="middle">94%</text>
+<text x="972" y="435" fill="#132d3d" font-size="15" font-weight="400" text-anchor="middle">90%</text>
+<text x="23" y="463" fill="#132d3d" font-size="15" font-weight="400" text-anchor="start">Dog</text>
+<rect x="454" y="445" width="34" height="26" fill="#eaf0f2"><title>Dog, 11 sequences. MAVID 100%, MLAGAN 100%.</title></rect>
+<text x="471" y="463" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="490" y="445" width="34" height="26" fill="#eaf0f2"><title>Dog, 12 sequences. MAVID 100%, MLAGAN 100%.</title></rect>
+<text x="507" y="463" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="526" y="445" width="34" height="26" fill="#eaf0f2"><title>Dog, 13 sequences. MAVID 100%, MLAGAN 100%.</title></rect>
+<text x="543" y="463" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="562" y="445" width="34" height="26" fill="#eaf0f2"><title>Dog, 14 sequences. MAVID 100%, MLAGAN 100%.</title></rect>
+<text x="579" y="463" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="598" y="445" width="34" height="26" fill="#eaf0f2"><title>Dog, 15 sequences. MAVID 100%, MLAGAN 100%.</title></rect>
+<text x="615" y="463" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="634" y="445" width="34" height="26" fill="#eaf0f2"><title>Dog, 16 sequences. MAVID 100%, MLAGAN 100%.</title></rect>
+<text x="651" y="463" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="670" y="445" width="34" height="26" fill="#eaf0f2"><title>Dog, 17 sequences. MAVID 100%, MLAGAN 100%.</title></rect>
+<text x="687" y="463" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="706" y="445" width="34" height="26" fill="#eaf0f2"><title>Dog, 18 sequences. MAVID 100%, MLAGAN 100%.</title></rect>
+<text x="723" y="463" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="742" y="445" width="34" height="26" fill="#eaf0f2"><title>Dog, 19 sequences. MAVID 100%, MLAGAN 100%.</title></rect>
+<text x="759" y="463" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="778" y="445" width="34" height="26" fill="#eaf0f2"><title>Dog, 20 sequences. MAVID 100%, MLAGAN 100%.</title></rect>
+<text x="795" y="463" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="814" y="445" width="34" height="26" fill="#eaf0f2"><title>Dog, 21 sequences. MAVID 100%, MLAGAN 100%.</title></rect>
+<text x="831" y="463" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<text x="901" y="463" fill="#132d3d" font-size="15" font-weight="400" text-anchor="middle">100%</text>
+<text x="972" y="463" fill="#132d3d" font-size="15" font-weight="400" text-anchor="middle">100%</text>
+<text x="23" y="491" fill="#132d3d" font-size="15" font-weight="400" text-anchor="start">Opossum</text>
+<rect x="490" y="473" width="34" height="26" fill="#b7e3db"><title>Opossum, 12 sequences. MAVID 90%, MLAGAN 74%.</title></rect>
+<text x="507" y="491" fill="#004d48" font-size="14" font-weight="700" text-anchor="middle">+16</text>
+<rect x="526" y="473" width="34" height="26" fill="#b7e3db"><title>Opossum, 13 sequences. MAVID 92%, MLAGAN 74%.</title></rect>
+<text x="543" y="491" fill="#004d48" font-size="14" font-weight="700" text-anchor="middle">+18</text>
+<rect x="562" y="473" width="34" height="26" fill="#006963"><title>Opossum, 14 sequences. MAVID 92%, MLAGAN 72%.</title></rect>
+<text x="579" y="491" fill="white" font-size="14" font-weight="700" text-anchor="middle">+20</text>
+<rect x="598" y="473" width="34" height="26" fill="#006963"><title>Opossum, 15 sequences. MAVID 92%, MLAGAN 72%.</title></rect>
+<text x="615" y="491" fill="white" font-size="14" font-weight="700" text-anchor="middle">+20</text>
+<rect x="634" y="473" width="34" height="26" fill="#006963"><title>Opossum, 16 sequences. MAVID 92%, MLAGAN 72%.</title></rect>
+<text x="651" y="491" fill="white" font-size="14" font-weight="700" text-anchor="middle">+20</text>
+<rect x="670" y="473" width="34" height="26" fill="#006963"><title>Opossum, 17 sequences. MAVID 92%, MLAGAN 72%.</title></rect>
+<text x="687" y="491" fill="white" font-size="14" font-weight="700" text-anchor="middle">+20</text>
+<rect x="706" y="473" width="34" height="26" fill="#b7e3db"><title>Opossum, 18 sequences. MAVID 90%, MLAGAN 72%.</title></rect>
+<text x="723" y="491" fill="#004d48" font-size="14" font-weight="700" text-anchor="middle">+18</text>
+<rect x="742" y="473" width="34" height="26" fill="#006963"><title>Opossum, 19 sequences. MAVID 92%, MLAGAN 72%.</title></rect>
+<text x="759" y="491" fill="white" font-size="14" font-weight="700" text-anchor="middle">+20</text>
+<rect x="778" y="473" width="34" height="26" fill="#006963"><title>Opossum, 20 sequences. MAVID 92%, MLAGAN 72%.</title></rect>
+<text x="795" y="491" fill="white" font-size="14" font-weight="700" text-anchor="middle">+20</text>
+<rect x="814" y="473" width="34" height="26" fill="#b7e3db"><title>Opossum, 21 sequences. MAVID 92%, MLAGAN 78%.</title></rect>
+<text x="831" y="491" fill="#004d48" font-size="14" font-weight="700" text-anchor="middle">+14</text>
+<text x="901" y="491" fill="#132d3d" font-size="15" font-weight="400" text-anchor="middle">92%</text>
+<text x="972" y="491" fill="#132d3d" font-size="15" font-weight="400" text-anchor="middle">78%</text>
+<text x="23" y="519" fill="#132d3d" font-size="15" font-weight="400" text-anchor="start">Tetraodon</text>
+<rect x="526" y="501" width="34" height="26" fill="#006963"><title>Tetraodon, 13 sequences. MAVID 88%, MLAGAN 48%.</title></rect>
+<text x="543" y="519" fill="white" font-size="14" font-weight="700" text-anchor="middle">+40</text>
+<rect x="562" y="501" width="34" height="26" fill="#006963"><title>Tetraodon, 14 sequences. MAVID 88%, MLAGAN 48%.</title></rect>
+<text x="579" y="519" fill="white" font-size="14" font-weight="700" text-anchor="middle">+40</text>
+<rect x="598" y="501" width="34" height="26" fill="#006963"><title>Tetraodon, 15 sequences. MAVID 88%, MLAGAN 48%.</title></rect>
+<text x="615" y="519" fill="white" font-size="14" font-weight="700" text-anchor="middle">+40</text>
+<rect x="634" y="501" width="34" height="26" fill="#006963"><title>Tetraodon, 16 sequences. MAVID 88%, MLAGAN 48%.</title></rect>
+<text x="651" y="519" fill="white" font-size="14" font-weight="700" text-anchor="middle">+40</text>
+<rect x="670" y="501" width="34" height="26" fill="#006963"><title>Tetraodon, 17 sequences. MAVID 88%, MLAGAN 48%.</title></rect>
+<text x="687" y="519" fill="white" font-size="14" font-weight="700" text-anchor="middle">+40</text>
+<rect x="706" y="501" width="34" height="26" fill="#006963"><title>Tetraodon, 18 sequences. MAVID 88%, MLAGAN 48%.</title></rect>
+<text x="723" y="519" fill="white" font-size="14" font-weight="700" text-anchor="middle">+40</text>
+<rect x="742" y="501" width="34" height="26" fill="#006963"><title>Tetraodon, 19 sequences. MAVID 88%, MLAGAN 48%.</title></rect>
+<text x="759" y="519" fill="white" font-size="14" font-weight="700" text-anchor="middle">+40</text>
+<rect x="778" y="501" width="34" height="26" fill="#006963"><title>Tetraodon, 20 sequences. MAVID 85%, MLAGAN 48%.</title></rect>
+<text x="795" y="519" fill="white" font-size="14" font-weight="700" text-anchor="middle">+37</text>
+<rect x="814" y="501" width="34" height="26" fill="#006963"><title>Tetraodon, 21 sequences. MAVID 85%, MLAGAN 40%.</title></rect>
+<text x="831" y="519" fill="white" font-size="14" font-weight="700" text-anchor="middle">+45</text>
+<text x="901" y="519" fill="#132d3d" font-size="15" font-weight="400" text-anchor="middle">85%</text>
+<text x="972" y="519" fill="#132d3d" font-size="15" font-weight="400" text-anchor="middle">40%</text>
+<text x="23" y="547" fill="#132d3d" font-size="15" font-weight="400" text-anchor="start">Lemur</text>
+<rect x="562" y="529" width="34" height="26" fill="#eaf0f2"><title>Lemur, 14 sequences. MAVID 100%, MLAGAN 100%.</title></rect>
+<text x="579" y="547" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="598" y="529" width="34" height="26" fill="#eaf0f2"><title>Lemur, 15 sequences. MAVID 100%, MLAGAN 100%.</title></rect>
+<text x="615" y="547" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="634" y="529" width="34" height="26" fill="#eaf0f2"><title>Lemur, 16 sequences. MAVID 100%, MLAGAN 100%.</title></rect>
+<text x="651" y="547" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="670" y="529" width="34" height="26" fill="#eaf0f2"><title>Lemur, 17 sequences. MAVID 100%, MLAGAN 100%.</title></rect>
+<text x="687" y="547" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="706" y="529" width="34" height="26" fill="#eaf0f2"><title>Lemur, 18 sequences. MAVID 100%, MLAGAN 100%.</title></rect>
+<text x="723" y="547" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="742" y="529" width="34" height="26" fill="#eaf0f2"><title>Lemur, 19 sequences. MAVID 100%, MLAGAN 100%.</title></rect>
+<text x="759" y="547" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="778" y="529" width="34" height="26" fill="#eaf0f2"><title>Lemur, 20 sequences. MAVID 100%, MLAGAN 100%.</title></rect>
+<text x="795" y="547" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="814" y="529" width="34" height="26" fill="#eaf0f2"><title>Lemur, 21 sequences. MAVID 100%, MLAGAN 100%.</title></rect>
+<text x="831" y="547" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<text x="901" y="547" fill="#132d3d" font-size="15" font-weight="400" text-anchor="middle">100%</text>
+<text x="972" y="547" fill="#132d3d" font-size="15" font-weight="400" text-anchor="middle">100%</text>
+<text x="23" y="575" fill="#132d3d" font-size="15" font-weight="400" text-anchor="start">Horse</text>
+<rect x="598" y="557" width="34" height="26" fill="#eaf0f2"><title>Horse, 15 sequences. MAVID 100%, MLAGAN 100%.</title></rect>
+<text x="615" y="575" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="634" y="557" width="34" height="26" fill="#eaf0f2"><title>Horse, 16 sequences. MAVID 100%, MLAGAN 100%.</title></rect>
+<text x="651" y="575" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="670" y="557" width="34" height="26" fill="#eaf0f2"><title>Horse, 17 sequences. MAVID 100%, MLAGAN 100%.</title></rect>
+<text x="687" y="575" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="706" y="557" width="34" height="26" fill="#eaf0f2"><title>Horse, 18 sequences. MAVID 100%, MLAGAN 100%.</title></rect>
+<text x="723" y="575" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="742" y="557" width="34" height="26" fill="#eaf0f2"><title>Horse, 19 sequences. MAVID 100%, MLAGAN 100%.</title></rect>
+<text x="759" y="575" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="778" y="557" width="34" height="26" fill="#eaf0f2"><title>Horse, 20 sequences. MAVID 100%, MLAGAN 100%.</title></rect>
+<text x="795" y="575" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="814" y="557" width="34" height="26" fill="#eaf0f2"><title>Horse, 21 sequences. MAVID 100%, MLAGAN 100%.</title></rect>
+<text x="831" y="575" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<text x="901" y="575" fill="#132d3d" font-size="15" font-weight="400" text-anchor="middle">100%</text>
+<text x="972" y="575" fill="#132d3d" font-size="15" font-weight="400" text-anchor="middle">100%</text>
+<text x="23" y="603" fill="#132d3d" font-size="15" font-weight="400" text-anchor="start">Pig</text>
+<rect x="634" y="585" width="34" height="26" fill="#eaf0f2"><title>Pig, 16 sequences. MAVID 100%, MLAGAN 100%.</title></rect>
+<text x="651" y="603" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="670" y="585" width="34" height="26" fill="#eaf0f2"><title>Pig, 17 sequences. MAVID 100%, MLAGAN 100%.</title></rect>
+<text x="687" y="603" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="706" y="585" width="34" height="26" fill="#eaf0f2"><title>Pig, 18 sequences. MAVID 100%, MLAGAN 100%.</title></rect>
+<text x="723" y="603" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="742" y="585" width="34" height="26" fill="#eaf0f2"><title>Pig, 19 sequences. MAVID 100%, MLAGAN 100%.</title></rect>
+<text x="759" y="603" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="778" y="585" width="34" height="26" fill="#eaf0f2"><title>Pig, 20 sequences. MAVID 100%, MLAGAN 100%.</title></rect>
+<text x="795" y="603" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="814" y="585" width="34" height="26" fill="#eaf0f2"><title>Pig, 21 sequences. MAVID 100%, MLAGAN 100%.</title></rect>
+<text x="831" y="603" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<text x="901" y="603" fill="#132d3d" font-size="15" font-weight="400" text-anchor="middle">100%</text>
+<text x="972" y="603" fill="#132d3d" font-size="15" font-weight="400" text-anchor="middle">100%</text>
+<text x="23" y="631" fill="#132d3d" font-size="15" font-weight="400" text-anchor="start">Cat</text>
+<rect x="670" y="613" width="34" height="26" fill="#eaf0f2"><title>Cat, 17 sequences. MAVID 100%, MLAGAN 100%.</title></rect>
+<text x="687" y="631" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="706" y="613" width="34" height="26" fill="#eaf0f2"><title>Cat, 18 sequences. MAVID 100%, MLAGAN 100%.</title></rect>
+<text x="723" y="631" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="742" y="613" width="34" height="26" fill="#eaf0f2"><title>Cat, 19 sequences. MAVID 100%, MLAGAN 100%.</title></rect>
+<text x="759" y="631" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="778" y="613" width="34" height="26" fill="#eaf0f2"><title>Cat, 20 sequences. MAVID 100%, MLAGAN 100%.</title></rect>
+<text x="795" y="631" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="814" y="613" width="34" height="26" fill="#eaf0f2"><title>Cat, 21 sequences. MAVID 100%, MLAGAN 100%.</title></rect>
+<text x="831" y="631" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<text x="901" y="631" fill="#132d3d" font-size="15" font-weight="400" text-anchor="middle">100%</text>
+<text x="972" y="631" fill="#132d3d" font-size="15" font-weight="400" text-anchor="middle">100%</text>
+<text x="23" y="659" fill="#132d3d" font-size="15" font-weight="400" text-anchor="start">Mouse</text>
+<rect x="706" y="641" width="34" height="26" fill="#eaf0f2"><title>Mouse, 18 sequences. MAVID 100%, MLAGAN 100%.</title></rect>
+<text x="723" y="659" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="742" y="641" width="34" height="26" fill="#eaf0f2"><title>Mouse, 19 sequences. MAVID 100%, MLAGAN 100%.</title></rect>
+<text x="759" y="659" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="778" y="641" width="34" height="26" fill="#eaf0f2"><title>Mouse, 20 sequences. MAVID 100%, MLAGAN 100%.</title></rect>
+<text x="795" y="659" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="814" y="641" width="34" height="26" fill="#eaf0f2"><title>Mouse, 21 sequences. MAVID 100%, MLAGAN 100%.</title></rect>
+<text x="831" y="659" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<text x="901" y="659" fill="#132d3d" font-size="15" font-weight="400" text-anchor="middle">100%</text>
+<text x="972" y="659" fill="#132d3d" font-size="15" font-weight="400" text-anchor="middle">100%</text>
+<text x="23" y="687" fill="#132d3d" font-size="15" font-weight="400" text-anchor="start">Baboon</text>
+<rect x="742" y="669" width="34" height="26" fill="#eaf0f2"><title>Baboon, 19 sequences. MAVID 100%, MLAGAN 100%.</title></rect>
+<text x="759" y="687" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="778" y="669" width="34" height="26" fill="#eaf0f2"><title>Baboon, 20 sequences. MAVID 100%, MLAGAN 100%.</title></rect>
+<text x="795" y="687" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="814" y="669" width="34" height="26" fill="#eaf0f2"><title>Baboon, 21 sequences. MAVID 100%, MLAGAN 100%.</title></rect>
+<text x="831" y="687" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<text x="901" y="687" fill="#132d3d" font-size="15" font-weight="400" text-anchor="middle">100%</text>
+<text x="972" y="687" fill="#132d3d" font-size="15" font-weight="400" text-anchor="middle">100%</text>
+<text x="23" y="715" fill="#132d3d" font-size="15" font-weight="400" text-anchor="start">Macaque</text>
+<rect x="778" y="697" width="34" height="26" fill="#f8d3bf"><title>Macaque, 20 sequences. MAVID 92%, MLAGAN 96%.</title></rect>
+<text x="795" y="715" fill="#873118" font-size="14" font-weight="700" text-anchor="middle">−4</text>
+<rect x="814" y="697" width="34" height="26" fill="#f8d3bf"><title>Macaque, 21 sequences. MAVID 92%, MLAGAN 96%.</title></rect>
+<text x="831" y="715" fill="#873118" font-size="14" font-weight="700" text-anchor="middle">−4</text>
+<text x="901" y="715" fill="#132d3d" font-size="15" font-weight="400" text-anchor="middle">92%</text>
+<text x="972" y="715" fill="#132d3d" font-size="15" font-weight="400" text-anchor="middle">96%</text>
+<text x="23" y="743" fill="#132d3d" font-size="15" font-weight="400" text-anchor="start">Chimp</text>
+<rect x="814" y="725" width="34" height="26" fill="#eaf0f2"><title>Chimp, 21 sequences. MAVID 100%, MLAGAN 100%.</title></rect>
+<text x="831" y="743" fill="#587182" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<text x="901" y="743" fill="#132d3d" font-size="15" font-weight="400" text-anchor="middle">100%</text>
+<text x="972" y="743" fill="#132d3d" font-size="15" font-weight="400" text-anchor="middle">100%</text>
+<text x="156" y="562" fill="#132d3d" font-size="16" font-weight="700" text-anchor="start">Higher coverage in 210 comparisons</text>
+<rect x="157" y="579" width="14" height="14" fill="#006963"><title></title></rect>
+<text x="218" y="592" fill="#006963" font-size="17" font-weight="700" text-anchor="end">103</text>
+<text x="234" y="592" fill="#132d3d" font-size="16" font-weight="400" text-anchor="start">MAVID higher</text>
+<rect x="157" y="613" width="14" height="14" fill="#587182"><title></title></rect>
+<text x="218" y="626" fill="#587182" font-size="17" font-weight="700" text-anchor="end">89</text>
+<text x="234" y="626" fill="#132d3d" font-size="16" font-weight="400" text-anchor="start">Equal at published precision</text>
+<rect x="157" y="647" width="14" height="14" fill="#a33f1e"><title></title></rect>
+<text x="218" y="660" fill="#a33f1e" font-size="17" font-weight="700" text-anchor="end">18</text>
+<text x="234" y="660" fill="#132d3d" font-size="16" font-weight="400" text-anchor="start">MLAGAN higher</text>
+<text x="156" y="714" fill="#425f70" font-size="14" font-weight="400" text-anchor="start">Darker cells mark differences of at least 20 points.</text>
+<rect x="23" y="771" width="981" height="1" fill="#c8d5da"><title></title></rect>
+<text x="23" y="801" fill="#132d3d" font-size="16" font-weight="400" text-anchor="start">Each species enters at the first filled cell in its row. Blank cells precede its inclusion.</text>
+<text x="23" y="827" fill="#425f70" font-size="15" font-weight="400" text-anchor="start">Coverage percentages are rounded as in the paper. Comparisons share species and sequences.</text>
+</g></svg>

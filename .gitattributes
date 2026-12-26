@@ -1,0 +1,6 @@
+# Preserve archival byte streams, including old line endings and whitespace.
+data/original/* -text -whitespace
+software/original/* -text -whitespace
+manuscript/mavid_ps.tex -text -whitespace
+manuscript/artwork/* -text -whitespace
+*.csv text eol=lf

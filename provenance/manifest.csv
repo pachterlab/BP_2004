@@ -1,0 +1,20 @@
+path,file,historical_date,origin,bytes,sha256,description
+manuscript/mavid_ps.tex,mavid_ps.tex,2003-11-13,Bray and Pachter working files,40503,d8d8af8761145981e070c37e6b51f382d7b5b96cd49e63c4ef46dfe8097d2cf7,Classic Mac newlines. Otherwise matches arXiv.
+manuscript/artwork/Figure1.ps,Figure1.ps,2003-11-13,https://arxiv.org/src/q-bio/0311018v1,34936,463c6a5bfdbe39362e02a8a18a1b56014013f9cf012f5bc7557f195bceea7b5b,Original vector artwork from v1
+manuscript/artwork/Figure2.ps,Figure2.ps,2003-11-13,https://arxiv.org/src/q-bio/0311018v1,853115,166f8048b01c82d2aa400753583467c699ef4b127434156050d6ca2b6511b97c,Original vector artwork from v1
+manuscript/artwork/Figure3.ps,Figure3.ps,2003-11-13,https://arxiv.org/src/q-bio/0311018v1,12069,5f9459f6d1ac230f8122b5ac065b18c7766015795ccbbafb8f67604c25d18d3f,Original vector artwork from v1
+manuscript/artwork/Figure4.ps,Figure4.ps,2003-11-13,https://arxiv.org/src/q-bio/0311018v1,53845,9297cb6e79f25522843913b13ad83d21a0f4f250c40cdc55e22e83922c37571b,Original vector artwork from v1
+manuscript/artwork/Table1.ps,Table1.ps,2003-11-13,https://arxiv.org/src/q-bio/0311018v1,146991,65d0b795cfb9ffd9134ae9e796f2eb010399f54d0c26cefa190094a842f244a2,Original vector artwork from v1
+data/original/mavidtable.txt,mavidtable.txt,2003-10-28,Bray and Pachter working files,2698,37209f48019a7b1696e96065329e91e86307142b84ebcdd69995a22ee042812b,Earlier MAVID export
+data/original/mlagantable.txt,mlagantable.txt,2003-10-28,Bray and Pachter working files,2715,7feebee763a1b2a63f6ef8dee6141cd9a0bc7d5b0d6d98126cc44a42c5eea71f,MLAGAN export
+data/original/tablenewnew.txt,tablenewnew.txt,2003-10-30,Bray and Pachter working files,2684,b96cdabd30c540f3ed21bbeb114d17e1c76baf56d795d403d510315705fde37b,Later export with clumped labels
+software/original/mavid-package-2.0.4.tar.gz,mavid-package-2.0.4.tar.gz,2006-02-27,Berkeley MAVID download archive,85863,9cfb216635ba463e8cb6de4e5e661c9e9c6d408af50a449af018ebfd11cf896a,Post-publication source distribution
+software/original/Copyright,Copyright,2006-02-27,Inside the 2.0.4 tarball,1377,81068392be856f73cf852dcd4e32635627f66e487e08fc25d8deb631cd2842d4,Unmodified Regents notice
+,arxiv.src,2003-11-13,https://arxiv.org/src/q-bio/0311018,215236,a124bf9d13ecbb7ac782fdc6a7c55fc15912dc3d400c8229c22a7066036d1719,Original six-file source package
+,journal.pdf,2004-04,https://authors.library.caltech.edu/api/records/nb32q-zt780/files/693.full.pdf/content,239969,b68a67a0d6bc286da9cedc2c5f9715f13306e9dccdccde82ef0bf06cc66d6d4a,Caltech copy of the journal article
+,Figure2.xls,2003-09-08,Bray and Pachter working files,9216,d71fc5bfd91d4b4da950ba99d04538f9a399e22a370b52e810aced299a4589c0,Sheet1 A1:A6 match journal Figure 3
+,combinedtable.xls,2003-10-28,Bray and Pachter working files,13824,e6cff2f8d594104b5c27fa01ba402e0bbf2f3843a1c314089220ea9853eda117,Early interleaved comparison before revision
+,download.html,2006-12-03,Berkeley MAVID download page,1043,bf47fdbc4d8505a798e97727b254c99066f851fc1d065ca3392d7fa72ff03a17,Lists February 27 2006 as the release date
+,mavid_linux_v0.9.tar.gz,2003-04-24,Berkeley MAVID download archive,41345,7664500518fa318d790088e149043ff50fe41dc5edc6810e04db537938383bb5,Historical Linux binaries. No main C++ source.
+,mavid-linux_mercator.zip,2004-11-27,Berkeley MAVID download archive,74610,d34b026f246f27f2acfc75ada91e4246ccd023e641db15939ba97b28495ab79e,Historical binaries from after publication
+,zoo.mfa,2003-09-24,"Berkeley data archive, zoo/mavid.mfa",68448926,8806e75ad53ec2c6a7933340f41177a0e33594ffb7f3026e35acbb944f81aabf,13 species. Excluded from 21-species analysis.

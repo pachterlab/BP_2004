@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Please cite the original Genome Research article when using this archive."
+title: "MAVID: Constrained Ancestral Alignment of Multiple Sequences (retrospective archive)"
+authors:
+  - family-names: Bray
+    given-names: Nicolas
+  - family-names: Pachter
+    given-names: Lior
+repository-code: "https://github.com/pachterlab/BP_2004"
+preferred-citation:
+  type: article
+  title: "MAVID: Constrained Ancestral Alignment of Multiple Sequences"
+  authors:
+    - family-names: Bray
+      given-names: Nicolas
+    - family-names: Pachter
+      given-names: Lior
+  journal: "Genome Research"
+  year: 2004
+  month: 4
+  volume: 14
+  issue: 4
+  start: 693
+  end: 699
+  doi: "10.1101/gr.1960404"

@@ -1,0 +1,7 @@
+source_cell,category,exons
+Sheet1!A1,Outside the homology map,6
+Sheet1!A2,In the map and uncovered,250
+Sheet1!A3,Aligned without an anchor,1609
+Sheet1!A4,Anchored in mouse and rat,1787
+Sheet1!A5,Anchored in rat only,88
+Sheet1!A6,Anchored in mouse only,187

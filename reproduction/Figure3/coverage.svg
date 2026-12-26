@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="475" viewBox="0 0 960 475" role="img">
+<title>Chromosome 20 exon coverage</title><desc>The six counts are from Figure2.xls and Figure 3 in the published paper. Percentages use all RefSeq exons.</desc>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g font-family="Helvetica, Arial, sans-serif">
+<text x="24" y="30" fill="#006963" font-size="14" font-weight="700" text-anchor="start">BRAY AND PACHTER     /     FIGURE 3     /     RECONSTRUCTION</text>
+<text x="24" y="72" fill="#132d3d" font-size="30" font-weight="700" text-anchor="start">Human chromosome 20 RefSeq exons</text>
+<text x="24" y="106" fill="#425f70" font-size="17" font-weight="400" text-anchor="start">The four categories below account for all 3,927 exons.</text>
+<rect x="25" y="135" width="475.72" height="50" fill="#006963"><title>Anchored in mouse or rat</title></rect>
+<rect x="25" y="215" width="15" height="15" fill="#006963"><title></title></rect>
+<text x="54" y="228" fill="#132d3d" font-size="18" font-weight="400" text-anchor="start">Anchored in mouse or rat</text>
+<text x="360" y="228" fill="#132d3d" font-size="18" font-weight="700" text-anchor="end">2,062</text>
+<text x="460" y="228" fill="#132d3d" font-size="18" font-weight="700" text-anchor="end">52.5%</text>
+<rect x="500.72" y="135" width="371.21" height="50" fill="#446992"><title>Aligned without an anchor</title></rect>
+<rect x="25" y="253" width="15" height="15" fill="#446992"><title></title></rect>
+<text x="54" y="266" fill="#132d3d" font-size="18" font-weight="400" text-anchor="start">Aligned without an anchor</text>
+<text x="360" y="266" fill="#132d3d" font-size="18" font-weight="700" text-anchor="end">1,609</text>
+<text x="460" y="266" fill="#132d3d" font-size="18" font-weight="700" text-anchor="end">41.0%</text>
+<rect x="871.93" y="135" width="57.68" height="50" fill="#9b6624"><title>In map and uncovered</title></rect>
+<rect x="25" y="291" width="15" height="15" fill="#9b6624"><title></title></rect>
+<text x="54" y="304" fill="#132d3d" font-size="18" font-weight="400" text-anchor="start">In map and uncovered</text>
+<text x="360" y="304" fill="#132d3d" font-size="18" font-weight="700" text-anchor="end">250</text>
+<text x="460" y="304" fill="#132d3d" font-size="18" font-weight="700" text-anchor="end">6.4%</text>
+<rect x="929.61" y="135" width="1.38" height="50" fill="#8c8582"><title>Outside homology map</title></rect>
+<rect x="25" y="329" width="15" height="15" fill="#8c8582"><title></title></rect>
+<text x="54" y="342" fill="#132d3d" font-size="18" font-weight="400" text-anchor="start">Outside homology map</text>
+<text x="360" y="342" fill="#132d3d" font-size="18" font-weight="700" text-anchor="end">6</text>
+<text x="460" y="342" fill="#132d3d" font-size="18" font-weight="700" text-anchor="end">0.2%</text>
+<rect x="497" y="209" width="1" height="144" fill="#c8d5da"><title></title></rect>
+<text x="530" y="228" fill="#006963" font-size="18" font-weight="700" text-anchor="start">Exons covered by anchors</text>
+<text x="530" y="263" fill="#132d3d" font-size="18" font-weight="400" text-anchor="start">1,787 in both species</text>
+<text x="530" y="294" fill="#132d3d" font-size="18" font-weight="400" text-anchor="start">88 in rat alone and 187 in mouse alone</text>
+<text x="530" y="332" fill="#006963" font-size="20" font-weight="700" text-anchor="start">2,062 of 3,927 exons  =  52.5%</text>
+<rect x="25" y="376" width="906" height="1" fill="#c8d5da"><title></title></rect>
+<text x="25" y="413" fill="#132d3d" font-size="19" font-weight="700" text-anchor="start">Anchors and additional alignments together cover 3,671 exons.</text>
+<text x="25" y="446" fill="#425f70" font-size="17" font-weight="400" text-anchor="start">This is 93.5% of all exons and 93.6% of the 3,921 exons in the homology map.</text>
+</g></svg>
