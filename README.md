@@ -10,6 +10,12 @@ Corrections to the results in the publication are [here](correction/README.md).
 
 MAVID aligns sequences along a guide tree. At each internal node it infers an ancestral sequence for each of the two child alignments, aligns the ancestors and uses their alignment to merge the two sets of sequences. Matches between genes supply constraints on the order of the aligned positions.
 
+## Rerunning MAVID on the CFTR region
+
+We recovered the [original 21-species alignment and tree](provenance/#cftr-archive) and reran MAVID. **The rerun reproduced overall exon coverage to within 1.7 percentage points.** Of 1,784 exon–species comparisons in a reconstructed test set, the archived alignment covered 1,619 and the rerun covered 1,649. Reconstructing the tree from the archived alignment reproduced all 39 branch lengths to five decimal places.
+
+Some individual comparisons differed substantially. One possible explanation is the change in software version. We used MAVID 2.0.4, released in February 2006, nearly two years after publication. We could not isolate the effect of the version because the original build is unknown and we also had to reconstruct the repeat masks, alignment constraints and exon list. See the [three-page report](reproduction/CFTR/MAVID-CFTR.pdf) and [results by species](reproduction/CFTR/coverage.csv).
+
 ## The CFTR comparison
 
 Table 1 starts with human and zebrafish and adds one species at a time. For each species the authors measured the percentage of alignable exons covered by its alignment to human. With all 21 sequences present, MAVID covered 96% of the zebrafish exons and MLAGAN covered 12%. The difference is 84 percentage points, shown at the right of the first row.
@@ -25,11 +31,12 @@ The preprint and the journal agree on all 420 percentages. Two working exports r
 | Material | What the archive supports |
 |---|---|
 | [November 2003 manuscript](manuscript/) | Rebuild the preprint with all four figures and Table 1 from the original artwork. |
+| [CFTR rerun](reproduction/#cftr-rerun) | Compare two new 21-species alignments with the archived MAVID alignment and reconstruct the deposited tree. |
 | [Table 1](reproduction/#table-1) | Compare the archived exports with the preprint and journal, including cells that precede the introduction of a species. |
 | [Figure 3](reproduction/#figure-3) | Recalculate the percentages from six archived spreadsheet values. |
 | [MAVID 2.0.4](software/) | Build the February 2006 release and check its six-sequence example. The exact executable used for publication is unknown. |
 
-The original 21-species input set, homology maps, intermediate alignments and complete run records have not been recovered. Rebuilding the paper and checking its numerical summaries do not rerun the genome alignments.
+The commands below check the historical files and published summaries. The separate [CFTR rerun](reproduction/#cftr-rerun) covered ten of the twenty alignment sizes in Table 1. We did not rerun MLAGAN.
 
 ## Run locally
 

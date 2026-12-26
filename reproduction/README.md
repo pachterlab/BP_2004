@@ -25,6 +25,26 @@ The two MAVID values occur in opposite order. Neither the export nor the printed
 
 [Analysis](../analysis/reproduce.py) · [Printed table](../data/table1_journal.csv) · [All comparisons](Table1/comparison.csv) · [Differences](Table1/differences.csv) · [New visualization](Table1/coverage.svg)
 
+## CFTR rerun
+
+[Comparison report](CFTR/MAVID-CFTR.pdf) · [Results by species](CFTR/coverage.csv) · [Archived files](../provenance/#cftr-archive)
+
+We removed the gaps from the deposited alignment to recover all 21 sequences, including 22,911,222 positions. We ran the unmodified [February 2006 release of MAVID](../software/) using the midpoint-rooted deposited tree as the first guide, then realigned the sequences using the tree inferred from the first pass. The guide for the first pass therefore carries information from the original alignment.
+
+We used human GENSCAN predictions from UCSC hg16 and translated sequence matches to construct anchors, and used low-complexity and repeated sequences to reconstruct masks. To score the alignments, we selected 127 human coding segments from ten genes in the region and used TBLASTX to identify eligible comparisons in each species. We counted a segment as covered if at least 70% of its bases were paired and at least 50% of the paired bases matched.
+
+| 21-species result | Archived alignment | First pass | Second pass |
+|---|---:|---:|---:|
+| Exon–species comparisons covered | 1,619 / 1,784 | 1,649 / 1,784 | 1,647 / 1,784 |
+| Zebrafish segments covered | 23 / 25 | 24 / 25 | 20 / 25 |
+| Internal splits shared with the deposited tree | 18 / 18 | 15 / 18 | 16 / 18 |
+
+The pooled counts use the same reconstructed panel throughout. Table 1 reports separate percentages by species. The first pass recovered 94.9% of the archived human–other species coordinate pairs within the selected coding segments and 80.0% across the region. The last four columns of the [CSV](CFTR/coverage.csv) give the archived and shared counts for the whole region, then for the coding segments.
+
+We also ran separate alignments on the first 2 through 8, 18 and 20 species in the paper’s order. Adding fugu as the eighth species increased zebrafish coverage from 68% to 96%, close to the reported change from 72% to 96%. At three species we obtained 44% for zebrafish, compared with 96% in Table 1. The opossum counts were identical at 18 and 20 species, so the rerun cannot resolve the reversal in the working export.
+
+The original executable may have behaved differently from version 2.0.4. The available files do not allow us to separate that effect from differences in the guide trees, masks, homology map or scoring panel. The report describes a separate test of an indexing change in the 2006 release. Neither pass in the table uses that change.
+
 ## Figure 3
 
 The first six cells of column A in `Sheet1` of **Figure2.xls** contain 6, 250, 1,609, 1,787, 88 and 187. Despite the filename, these match all six labels in **Figure 3** on page 696, in order. The categories in the [CSV](../data/figure3.csv) come from the figure legend. The two other worksheets are empty.

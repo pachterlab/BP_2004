@@ -20,8 +20,10 @@ The repository was assembled in December 2026. Dates on the working files are th
 
 A populated `path` identifies a file preserved here. A blank path records an external or locally inspected file by checksum only. The article PDF and source tarball are linked. The older binaries, private workbook containers, archived web page and 13-species alignment are recorded for provenance. The repository contains the underlying table exports and a [cell-level extraction of Figure 3](../data/figure3.csv). The raw text files preserve their original newlines, including classic Macintosh carriage returns.
 
-## Limits
+## CFTR archive
 
-The article points to supplemental data at `baboon.math.berkeley.edu/mavid/data/`. That hostname did not resolve during reconstruction. The surviving zoo alignment contains 13 rows of 5,178,978 columns. It omits several species used in the 21-species comparison and cannot reproduce the sequence of smaller alignments in Table 1. Its precise relationship to those runs is unknown.
+The Internet Archive preserved the [supplement page](https://web.archive.org/web/20040404191504/http://baboon.math.berkeley.edu/mavid/data/), the [21-species alignment](https://web.archive.org/web/20051111191129id_/http://baboon.math.berkeley.edu/mavid/data/zoo21_mavid.mfa.gz) and the [neighbor-joining tree](https://web.archive.org/web/20031220003328id_/http://baboon.math.berkeley.edu/mavid/data/zoo21_mavid.ph). The alignment has 7,338,564 columns. Its gzip header is dated November 18, 2003. The archived tree is an output of the analysis. The 13-species Berkeley file recorded above is a different alignment.
 
-The original program version, complete input files, masks, homology maps, alignment intermediates, tree iterations and per-exon assignments would be needed for an end-to-end rerun. The 2006 program is preserved separately. Its successful example run is evidence about that release alone.
+To verify the tree, we computed the fraction of mismatches for each pair of species, using only columns in which both rows contain A, C, G or T. Neighbor joining on those 210 distances recovered all 18 internal splits and all 39 branch lengths at the precision stored in the tree file.
+
+The [rerun](../reproduction/#cftr-rerun) uses the sequences recovered from the 21-species alignment. The original program build, masks, homology maps, intermediate trees and per-exon assignments remain unavailable. The gzip date alone cannot establish which alignment was scored for the October 2003 working exports.
